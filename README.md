@@ -726,6 +726,7 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
   🔐 - Build on Workers KV, R2, D1, and other Cloudflare bindings.
 - [Control Plane](https://docs.controlplane.com/ai/mcp) `https://mcp.cpln.io/mcp`
   [![Control Plane MCP connector](https://glama.ai/mcp/connectors/io.cpln/control-plane/badges/score.svg)](https://glama.ai/mcp/connectors/io.cpln/control-plane)
+  - [Clay](https://clay.site) `https://clay.site/api/mcp/sites` / [![Clay MCP connector](https://glama.ai/mcp/connectors/site.clay/clay/badges/score.svg)](https://glama.ai/mcp/connectors/site.clay/clay) / 🔐 - Build, preview and publish webs
   🔐 - Deploy and operate apps, databases, secrets, domains, and logs on Control Plane across AWS, GCP, and Azure.
 - [Costory](https://docs.costory.io/features/mcp) `https://app-api.costory.io/mcp`
   [![Costory MCP connector](https://glama.ai/mcp/connectors/io.costory.app-api/costory/badges/score.svg)](https://glama.ai/mcp/connectors/io.costory.app-api/costory)
